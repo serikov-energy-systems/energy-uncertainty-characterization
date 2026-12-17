@@ -1,0 +1,150 @@
+{
+ "morris_top": {
+  "energy_cost": [
+   [
+    "gas_price",
+    41.808
+   ],
+   [
+    "wacc",
+    27.228
+   ],
+   [
+    "capex_onwind",
+    15.375
+   ],
+   [
+    "co2_price",
+    13.328
+   ]
+  ],
+  "fossil_share": [
+   [
+    "gas_price",
+    0.386
+   ],
+   [
+    "co2_price",
+    0.196
+   ],
+   [
+    "wacc",
+    0.139
+   ],
+   [
+    "capex_solar",
+    0.089
+   ]
+  ],
+  "cap_solar": [
+   [
+    "gas_price",
+    124486.615
+   ],
+   [
+    "capex_solar",
+    91262.996
+   ],
+   [
+    "wacc",
+    55068.043
+   ],
+   [
+    "co2_price",
+    43632.298
+   ]
+  ],
+  "cap_onwind": [
+   [
+    "gas_price",
+    59695.866
+   ],
+   [
+    "capex_onwind",
+    55191.038
+   ],
+   [
+    "co2_price",
+    29153.267
+   ],
+   [
+    "wacc",
+    24232.892
+   ]
+  ],
+  "cap_battery": [
+   [
+    "gas_price",
+    46013.625
+   ],
+   [
+    "wacc",
+    20694.872
+   ],
+   [
+    "capex_solar",
+    18944.779
+   ],
+   [
+    "capex_battery",
+    15556.194
+   ]
+  ],
+  "cap_ccgt": [
+   [
+    "capex_ccgt",
+    24906.583
+   ],
+   [
+    "gas_price",
+    13200.657
+   ],
+   [
+    "capex_ocgt",
+    8598.162
+   ],
+   [
+    "capex_solar",
+    8501.221
+   ]
+  ]
+ },
+ "regret": {
+  "A": {
+   "n_scen": 60,
+   "ws_mean_bn": 41.2019931662016,
+   "best_mean_plan": "C197",
+   "evpi_bn": 1.1222362386578184,
+   "evpi_pct": 2.723742596944071,
+   "base_plan_regret_bn": 1.6160146120492782,
+   "minimax_plan": "A8",
+   "minimax_max_regret_bn": 5.171691759208099,
+   "mean_plan_max_regret_bn": 7.084712479054253,
+   "minimax_mean_regret_bn": 1.2584353584594996
+  },
+  "B": {
+   "n_scen": 60,
+   "ws_mean_bn": 43.756915831113055,
+   "best_mean_plan": "C251",
+   "evpi_bn": 2.0760008975219217,
+   "evpi_pct": 4.74439493298519,
+   "base_plan_regret_bn": 3.1730339103042757,
+   "minimax_plan": "B276",
+   "minimax_max_regret_bn": 12.212211816125118,
+   "mean_plan_max_regret_bn": 13.774982038564765,
+   "minimax_mean_regret_bn": 2.279880143730429
+  },
+  "C": {
+   "n_scen": 60,
+   "ws_mean_bn": 46.04903351431278,
+   "best_mean_plan": "C100",
+   "evpi_bn": 5.778902531236242,
+   "evpi_pct": 12.549454549225374,
+   "base_plan_regret_bn": 8.59229281758021,
+   "minimax_plan": "B68",
+   "minimax_max_regret_bn": 28.808961582863862,
+   "mean_plan_max_regret_bn": 30.050459258002334,
+   "minimax_mean_regret_bn": 6.311484593571622
+  }
+ }
+}

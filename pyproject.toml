@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uqchar"
+version = "0.1.0"
+description = "Characterise input uncertainty of energy planning models from data and propagate it to capacity decisions"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas", "hmmlearn", "SALib", "pypsa", "highspy", "matplotlib", "openpyxl", "duckdb"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,11 @@
+input,evppi_bn,evppi_pct_of_ws
+gas_price,0.8894,2.0325
+demand_scale,0.4194,0.9584
+co2_price,0.276,0.6307
+wacc,0.1894,0.4329
+capex_solar,0.0352,0.0804
+capex_offwind,0.0075,0.0172
+capex_onwind,0.0,0.0
+capex_ccgt,0.0,0.0
+capex_battery,0.0,0.0
+capex_ocgt,0.0,0.0
