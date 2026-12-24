@@ -57,3 +57,5 @@ pytest
 ```
 
 Data come from the public sources listed in `scripts/01_download.py`; their own terms apply.
+
+Code: MIT licence. Data keep the licences of their sources.
